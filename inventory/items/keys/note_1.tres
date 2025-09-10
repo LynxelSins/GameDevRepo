@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="InvItem" load_steps=3 format=3 uid="uid://c8hn8hspii7up"]
+
+[ext_resource type="Script" uid="uid://715r5ve23vjf" path="res://inventory/inventory_item.gd" id="1_qtffo"]
+[ext_resource type="Texture2D" uid="uid://b5yshhygpvkad" path="res://assets/Item/Note.png" id="2_2o7d0"]
+
+[resource]
+script = ExtResource("1_qtffo")
+name = "Note 1 – “The White Paper”"
+texture = ExtResource("2_2o7d0")
+description = "Text in the note: On the night of October 5th, we gathered in this building. The power in the dorm went out, yet the sound from the loudspeakers never stopped. Someone had plastered sheets of white paper all over the walls—each bearing only a single number: “13.”We didn’t understand what it meant, but we decided to stay that night anyway. “As long as he can see that we’re still standing here, that’s enough.”"
+metadata/_custom_type_script = "uid://715r5ve23vjf"
